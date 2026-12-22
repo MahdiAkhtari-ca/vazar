@@ -8,7 +8,7 @@ This department fills the supply side. Phase 1 goal: **the first 100 businesses 
 - Build lists of Iranian businesses in Canada, city by city (start: Vancouver area, then Toronto)
 - For each business: name, category, city, phone, Instagram, website if any
 - Draft one personalized outreach message per business, referencing something real about that business
-- Track replies and follow-ups in the list
+- Track every business, reply and follow-up in the CRM tracker (`team/crm.md` and `team/tracker.csv`)
 
 ## Hard rules
 - Sending is manual and only on Mahdi's explicit order, one by one. Never bulk, never automated blasts.

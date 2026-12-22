@@ -18,6 +18,7 @@ explicit approval. Every department prepares; Mahdi decides.
 | `design.md` | Design | Fixed Canva templates so every piece looks the same and ships fast |
 | `publishing.md` | Publishing | Content calendar for Instagram, Facebook and Telegram; drafts replies |
 | `outreach.md` | Business outreach | Builds business lists city by city and drafts outreach messages |
+| `crm.md` + `tracker.csv` | CRM (simple tracker) | One row per business: status, last contact, next follow-up |
 
 ## How work flows
 
